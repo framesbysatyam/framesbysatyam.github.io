@@ -102,3 +102,21 @@ if (lightbox && viewerImage) {
     }
   });
 }
+/* INFINITE REEL INTERACTIONS */
+
+const reel = document.querySelector(".reel-track");
+
+if (reel) {
+  reel.addEventListener("touchstart", () => {
+    reel.style.animationPlayState = "paused";
+  });
+
+  reel.addEventListener("touchend", () => {
+    reel.style.animationPlayState = "running";
+  });
+
+  document.addEventListener("visibilitychange", () => {
+    reel.style.animationPlayState =
+      document.hidden ? "paused" : "running";
+  });
+}
