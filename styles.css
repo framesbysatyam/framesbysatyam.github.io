@@ -10,11 +10,11 @@
 .img-portrait {
   background-image: url("images/satyam-portrait-1.jpg");
 }
-.img-event {
+.img-detail {
   background-image: url("images/performance-4.jpeg");
 }
-.img-detail {
-  background-image: url("images/performance-1.png");
+.img-event {
+  background-image: url("images/performance-3.jpg");
 }
 .film-bg {
   background-image: url("images/performance-4.jpeg");
