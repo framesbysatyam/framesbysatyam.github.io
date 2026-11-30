@@ -252,3 +252,106 @@ body.lightbox-open {
     animation: none;
   }
 }
+/* MY CREATIVE JOURNEY */
+
+.journey-section {
+  padding: 110px 7%;
+  position: relative;
+  overflow: hidden;
+}
+
+.journey-heading {
+  margin: 35px 0 70px;
+}
+
+.journey-heading h2 {
+  font-size: clamp(42px, 7vw, 82px);
+  line-height: 0.98;
+  letter-spacing: -3px;
+  font-weight: 400;
+}
+
+.journey-heading h2 em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.journey-heading p {
+  max-width: 440px;
+  color: #999;
+  line-height: 1.8;
+  margin-top: 22px;
+}
+
+.journey-timeline {
+  max-width: 850px;
+  margin-left: auto;
+  border-left: 1px solid rgba(255,255,255,0.2);
+  padding-left: 38px;
+}
+
+.journey-item {
+  position: relative;
+  padding: 0 0 65px;
+}
+
+.journey-item:last-child {
+  padding-bottom: 0;
+}
+
+.journey-item::before {
+  content: "";
+  position: absolute;
+  left: -44px;
+  top: 5px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #d6b47a;
+  box-shadow: 0 0 18px rgba(214,180,122,0.5);
+}
+
+.journey-item span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #c5a675;
+}
+
+.journey-item h3 {
+  font-size: clamp(23px, 3vw, 34px);
+  font-weight: 400;
+  margin: 14px 0;
+}
+
+.journey-item p {
+  max-width: 570px;
+  color: #999;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+@media (max-width: 600px) {
+  .journey-section {
+    padding: 75px 6%;
+  }
+
+  .journey-heading {
+    margin-bottom: 50px;
+  }
+
+  .journey-heading h2 {
+    letter-spacing: -1.5px;
+  }
+
+  .journey-timeline {
+    padding-left: 27px;
+  }
+
+  .journey-item::before {
+    left: -33px;
+  }
+
+  .journey-item {
+    padding-bottom: 48px;
+  }
+}
